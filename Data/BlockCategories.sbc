@@ -61,6 +61,17 @@
                 <string>LargeMissileTurret/LargeCalibreTurret</string>
                 <string>LargeMissileTurret/LargeBlockMediumCalibreTurret</string>
                 <string>LargeMissileTurret/SmallBlockMediumCalibreTurret</string>
+                <!-- Warfare 3 -->
+                <string>LargeMissileTurret/LargeCalibreTurretType2</string>
+                <string>LargeMissileTurret/LargeBlockMediumCalibreTurretType2</string>
+                <string>LargeMissileTurret/SmallBlockMediumCalibreTurretType2</string>
+                <string>LargeGatlingTurret/AutoCannonTurretType2</string>
+                <string>SmallMissileLauncherReload/SmallBlockMediumCalibreGunType2</string>
+                <string>SmallGatlingGun/SmallBlockAutocannonType2</string>
+                <string>SmallMissileLauncher/LargeInsetFlareLauncher</string>
+                <string>SmallMissileLauncher/SmallInsetFlareLauncher</string>
+                <string>SmallMissileLauncher/LargeBlockTorpedoLauncher</string>
+                <string>SmallMissileLauncher/SmallBlockTorpedoLauncher</string>
             </ItemIds>
         </Category>
 
@@ -76,17 +87,26 @@
             <IsBlockCategory>false</IsBlockCategory>
             <IsToolCategory>true</IsToolCategory>
             <ItemIds>
-                <string>SmallMissileLauncher/LargeMissileLauncher</string>
-                <string>SmallGatlingGun/(null)</string>
-                <string>SmallGatlingGun/SmallGatlingGunWarfare2</string>
-                <string>SmallGatlingGun/SmallBlockAutocannon</string>
-                <string>SmallMissileLauncher/(null)</string>
-                <string>SmallMissileLauncherReload/SmallRocketLauncherReload</string>
-                <string>SmallMissileLauncher/SmallMissileLauncherWarfare2</string>
-                <string>SmallMissileLauncherReload/LargeRailgun</string>
-                <string>SmallMissileLauncherReload/SmallRailgun</string>
-                <string>SmallMissileLauncherReload/SmallBlockMediumCalibreGun</string>
-                <string>SmallMissileLauncher/LargeBlockLargeCalibreGun</string>
+				<string>SmallMissileLauncher/LargeMissileLauncher</string>
+				<string>SmallGatlingGun/(null)</string>
+				<string>SmallGatlingGun/SmallGatlingGunWarfare2</string>
+				<string>SmallGatlingGun/SmallBlockAutocannon</string>
+                <string>SmallGatlingGun/SmallBlockAutocannonType2</string>
+				<string>SmallMissileLauncher/(null)</string>
+				<string>SmallMissileLauncherReload/SmallRocketLauncherReload</string>
+				<string>SmallMissileLauncher/SmallMissileLauncherWarfare2</string>
+				<string>SmallMissileLauncherReload/LargeRailgun</string>
+				<string>SmallMissileLauncherReload/SmallRailgun</string>
+				<string>SmallMissileLauncherReload/SmallBlockMediumCalibreGun</string>
+                <string>SmallMissileLauncherReload/SmallBlockMediumCalibreGunType2</string>
+				<string>SmallMissileLauncher/LargeBlockLargeCalibreGun</string>
+                <string>SmallMissileLauncher/LargeBlockLargeCalibreGunType2</string>
+				<string>SmallMissileLauncher/LargeFlareLauncher</string>
+                <string>SmallMissileLauncher/LargeInsetFlareLauncher</string>
+				<string>SmallMissileLauncher/SmallFlareLauncher</string>
+                <string>SmallMissileLauncher/SmallInsetFlareLauncher</string>
+                <string>SmallMissileLauncher/LargeBlockTorpedoLauncher</string>
+                <string>SmallMissileLauncher/SmallBlockTorpedoLauncher</string>
             </ItemIds>
         </Category>
     </CategoryClasses>

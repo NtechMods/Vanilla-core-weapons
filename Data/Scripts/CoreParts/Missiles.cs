@@ -201,7 +201,8 @@ namespace Scripts
                 },
             },
             Ammos = new[] {
-                MissileAmmo, // Must list all primary, shrapnel, and pattern ammos.
+                RocketAmmo,
+                HomingMissileAmmo // Must list all primary, shrapnel, and pattern ammos.
             },
             //Animations = Weapon75_Animation,
             //Upgrades = UpgradeModules,
@@ -385,7 +386,8 @@ namespace Scripts
                 },
             },
             Ammos = new[] {
-                MissileAmmo, // Must list all primary, shrapnel, and pattern ammos.
+                RocketAmmo,
+                HomingMissileAmmo, // Must list all primary, shrapnel, and pattern ammos.
             },
             //Animations = Weapon75_Animation,
             //Upgrades = UpgradeModules,
@@ -561,7 +563,8 @@ namespace Scripts
                 },
             },
             Ammos = new[] {
-                MissileAmmo, // Must list all primary, shrapnel, and pattern ammos.
+                RocketAmmo,
+                HomingMissileAmmo // Must list all primary, shrapnel, and pattern ammos.
             },
             //Animations = Weapon75_Animation,
             //Upgrades = UpgradeModules,
@@ -740,7 +743,8 @@ namespace Scripts
                 },
             },
             Ammos = new[] {
-                MissileAmmo, // Must list all primary, shrapnel, and pattern ammos.
+                RocketAmmo,
+                HomingMissileAmmo // Must list all primary, shrapnel, and pattern ammos.
             },
             //Animations = Weapon75_Animation,
             //Upgrades = UpgradeModules,
@@ -918,7 +922,8 @@ namespace Scripts
                 },
             },
             Ammos = new[] {
-                MissileAmmo, // Must list all primary, shrapnel, and pattern ammos.
+                RocketAmmo,
+                HomingMissileAmmo // Must list all primary, shrapnel, and pattern ammos.
             },
             //Animations = Weapon75_Animation,
             //Upgrades = UpgradeModules,
@@ -1092,7 +1097,8 @@ namespace Scripts
                 },
             },
             Ammos = new[] {
-                MissileAmmo, // Must list all primary, shrapnel, and pattern ammos.
+                RocketAmmo,
+                HomingMissileAmmo // Must list all primary, shrapnel, and pattern ammos.
             },
             //Animations = Weapon75_Animation,
             //Upgrades = UpgradeModules,
@@ -1268,7 +1274,8 @@ namespace Scripts
                 },
             },
             Ammos = new[] {
-                MissileAmmo, // Must list all primary, shrapnel, and pattern ammos.
+                RocketAmmo,
+                HomingMissileAmmo // Must list all primary, shrapnel, and pattern ammos.
             },
             //Animations = Weapon75_Animation,
             //Upgrades = UpgradeModules,

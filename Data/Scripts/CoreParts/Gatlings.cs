@@ -363,8 +363,9 @@ namespace Scripts {
             //Animations = Weapon75_Animation,
             //Upgrades = UpgradeModules,
         };
+       
         
-        WeaponDefinition SmallGatlingGun => new WeaponDefinition
+        WeaponDefinition SmallGatlingGun => new WeaponDefinition // Includes the reskin
         {
             Assignments = new ModelAssignmentsDef
             {

@@ -726,5 +726,856 @@
             </TargetingGroups>
         </Definition>
 
+
+        <!-- Warfare 3 stuff -->
+
+        <Definition xsi:type="MyObjectBuilder_LargeTurretBaseDefinition">
+            <Id>
+                <TypeId>LargeMissileTurret</TypeId>
+                <SubtypeId>LargeCalibreTurretType2</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_LargeCalibreTurretType2</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\ArtilleryTurret.dds</Icon>
+            <Description>Description_LargeCalibreTurret</Description>
+            <CubeSize>Large</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <PlaceDecals>false</PlaceDecals>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="3" y="3" z="3" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Large\ArtilleryTurret.mwm</Model>
+            <UseModelIntersection>true</UseModelIntersection>
+            <Components>
+                <Component Subtype="SteelPlate" Count="150" />
+                <Component Subtype="Construction" Count="300" />
+                <Component Subtype="MetalGrid" Count="50" />
+                <Component Subtype="LargeTube" Count="40" />
+                <Component Subtype="Motor" Count="30" />
+                <Component Subtype="Computer" Count="20" />
+                <Component Subtype="Construction" Count="100" />
+                <Component Subtype="SteelPlate" Count="300" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Bottom" StartX="0.5" StartY="0.5" EndX="2.5" EndY="2.5" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.33" File="Models\Cubes\Large\ArtilleryTurret_Constructions1.mwm" />
+                <Model BuildPercentUpperBound="0.66" File="Models\Cubes\Large\ArtilleryTurret_Constructions2.mwm" />
+                <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Large\ArtilleryTurret_Constructions3.mwm" />
+            </BuildProgressModels>
+            <VoxelPlacement>
+                <!--Possible settings Both,InVoxel,OutsideVoxel,Volumetric. If volumetric set than MaxAllowed and MinAllowed will be used.-->
+                <StaticMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0</MinAllowed>
+                </StaticMode>
+                <DynamicMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0.01</MinAllowed>
+                </DynamicMode>
+            </VoxelPlacement>
+            <BlockPairName>LargeCalibreTurretType2</BlockPairName>
+            <MirroringY>Z</MirroringY>
+            <MirroringZ>Y</MirroringZ>
+            <EdgeType>Light</EdgeType>
+            <BuildTimeSeconds>100</BuildTimeSeconds>
+            <OverlayTexture>Textures\GUI\Screens\turret_overlay.dds</OverlayTexture>
+            <WeaponDefinitionId Subtype="LargeCalibreTurret" />
+            <EnabledTargetingOptions>LargeShips Stations Enemies</EnabledTargetingOptions>
+            <HiddenTargetingOptions>Players Asteroids Missiles Friends</HiddenTargetingOptions>
+            <InventoryMaxVolume>0.6</InventoryMaxVolume>
+            <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
+            <DamagedSound>ParticleWeapExpl</DamagedSound>
+            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <MinElevationDegrees>-15</MinElevationDegrees>
+            <MaxElevationDegrees>60</MaxElevationDegrees>
+            <MinAzimuthDegrees>-180</MinAzimuthDegrees>
+            <MaxAzimuthDegrees>180</MaxAzimuthDegrees>
+            <IdleRotation>true</IdleRotation>
+            <MaxRangeMeters>800</MaxRangeMeters>
+            <RotationSpeed>0.0002</RotationSpeed>
+            <ElevationSpeed>0.0002 </ElevationSpeed>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <MinFov>0.1</MinFov>
+            <MaxFov>1.04719755</MaxFov>
+            <DestroyEffect>BlockDestroyedExplosion_Large</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <PCU>275</PCU>
+            <IsAirTight>false</IsAirTight>
+            <AmmoPullAmountPerTick>2</AmmoPullAmountPerTick>
+            <InventoryFillFactorMin>.25</InventoryFillFactorMin>
+            <InventoryFillFactorMax>.5</InventoryFillFactorMax>
+            <TieredUpdateTimes>
+                <unsignedInt>10</unsignedInt>
+                <unsignedInt>0</unsignedInt>
+            </TieredUpdateTimes>
+            <TargetingGroups>
+                <string>Weapons</string>
+            </TargetingGroups>
+            <UpCameraOffset>1.0</UpCameraOffset>
+            <ForwardCameraOffset>-2</ForwardCameraOffset>
+            <AimingOffset>
+                <X>0</X>
+                <Y>-2</Y>
+                <Z>0</Z>
+            </AimingOffset>
+            <DLC>Warfare3</DLC>
+        </Definition>
+
+<Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
+            <Id>
+                <TypeId>SmallMissileLauncher</TypeId>
+                <SubtypeId>LargeBlockLargeCalibreGunType2</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_HeavyCalibreGunType2</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\LargeBlockLargeCalibreGunType2.dds</Icon>
+            <Description>Description_HeavyCalibreGun</Description>
+            <CubeSize>Large</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="4" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Large\ArtilleryCannon.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="100" />
+                <Component Subtype="Construction" Count="20" />
+                <Component Subtype="MetalGrid" Count="20" />
+                <Component Subtype="LargeTube" Count="20" />
+                <Component Subtype="Computer" Count="5" />
+                <Component Subtype="SteelPlate" Count="150" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Left" StartX="3" StartY="0" EndX="4" EndY="0.9" />
+                <MountPoint Side="Left" StartX="2.6" StartY="0.3" EndX="3" EndY="0.7" />
+                <MountPoint Side="Right" StartX="0" StartY="0" EndX="1" EndY="0.9" />
+                <MountPoint Side="Right" StartX="1" StartY="0.3" EndX="1.4" EndY="0.7" />
+                <MountPoint Side="Bottom" StartX="0" StartY="3" EndX="1" EndY="4" />
+                <MountPoint Side="Back" StartX="0" StartY="0" EndX="1" EndY="0.9" Default="true" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.33" File="Models\Cubes\large\ArtilleryCannon_Constructions1.mwm" />
+                <Model BuildPercentUpperBound="0.66" File="Models\Cubes\large\ArtilleryCannon_Constructions2.mwm" />
+                <Model BuildPercentUpperBound="1.00" File="Models\Cubes\large\ArtilleryCannon_Constructions3.mwm" />
+            </BuildProgressModels>
+            <MirroringY>Z</MirroringY>
+            <MirroringZ>Y</MirroringZ>
+            <BlockPairName>LargeCalibreGunType2</BlockPairName>
+            <Center x="0" y="0" z="3" />
+            <BuildTimeSeconds>60</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <WeaponDefinitionId Subtype="LargeCalibreGun" />
+            <LaserPointerEnabled>false</LaserPointerEnabled>
+            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <InventoryMaxVolume>0.3</InventoryMaxVolume>
+            <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
+            <DamagedSound>ParticleWeapExpl</DamagedSound>
+            <DestroyEffect>BlockDestroyedExplosion_Large</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <PCU>70</PCU>
+            <IsAirTight>false</IsAirTight>
+            <TargetingGroups>
+                <string>Weapons</string>
+            </TargetingGroups>
+            <DestroyEffectOffset>
+                <X>0</X>
+                <Y>0</Y>
+                <Z>4</Z>
+            </DestroyEffectOffset>
+            <DamageEffectOffset>
+                <X>0</X>
+                <Y>0</Y>
+                <Z>4</Z>
+            </DamageEffectOffset>
+            <DLC>Warfare3</DLC>
+        </Definition>
+
+        <Definition xsi:type="MyObjectBuilder_LargeTurretBaseDefinition">
+            <Id>
+                <TypeId>LargeMissileTurret</TypeId>
+                <SubtypeId>LargeBlockMediumCalibreTurretType2</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_MediumCalibreTurretType2</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\LargeBlockMediumCalibreTurretType2.dds</Icon>
+            <Description>Description_MediumCalibreTurret</Description>
+            <CubeSize>Large</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <PlaceDecals>false</PlaceDecals>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="3" y="2" z="3" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Large\AssaultTurretReskin.mwm</Model>
+            <UseModelIntersection>true</UseModelIntersection>
+            <Components>
+                <Component Subtype="SteelPlate" Count="100" />
+                <Component Subtype="Construction" Count="200" />
+                <Component Subtype="MetalGrid" Count="30" />
+                <Component Subtype="LargeTube" Count="30" />
+                <Component Subtype="Motor" Count="20" />
+                <Component Subtype="Computer" Count="20" />
+                <Component Subtype="Construction" Count="80" />
+                <Component Subtype="SteelPlate" Count="200" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Bottom" StartX="0.9" StartY="0.9" EndX="2.1" EndY="2.1" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.33" File="Models\Cubes\Large\AssaultTurretReskinConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="0.66" File="Models\Cubes\Large\AssaultTurretReskinConstruction_2.mwm" />
+                <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Large\AssaultTurretReskinConstruction_3.mwm" />
+            </BuildProgressModels>
+            <VoxelPlacement>
+                <!--Possible settings Both,InVoxel,OutsideVoxel,Volumetric. If volumetric set than MaxAllowed and MinAllowed will be used.-->
+                <StaticMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0</MinAllowed>
+                </StaticMode>
+                <DynamicMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0.01</MinAllowed>
+                </DynamicMode>
+            </VoxelPlacement>
+            <BlockPairName>MediumCalibreTurretType2</BlockPairName>
+            <MirroringY>Z</MirroringY>
+            <MirroringZ>Y</MirroringZ>
+            <EdgeType>Light</EdgeType>
+            <BuildTimeSeconds>80</BuildTimeSeconds>
+            <OverlayTexture>Textures\GUI\Screens\turret_overlay.dds</OverlayTexture>
+            <WeaponDefinitionId Subtype="MediumCalibreTurret" />
+            <EnabledTargetingOptions>LargeShips SmallShips Stations Enemies</EnabledTargetingOptions>
+            <HiddenTargetingOptions>Asteroids Missiles Friends</HiddenTargetingOptions>
+            <InventoryMaxVolume>0.18</InventoryMaxVolume>
+            <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
+            <DamagedSound>ParticleWeapExpl</DamagedSound>
+            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <MinElevationDegrees>-20</MinElevationDegrees>
+            <MaxElevationDegrees>75</MaxElevationDegrees>
+            <MinAzimuthDegrees>-180</MinAzimuthDegrees>
+            <MaxAzimuthDegrees>180</MaxAzimuthDegrees>
+            <IdleRotation>true</IdleRotation>
+            <MaxRangeMeters>800</MaxRangeMeters>
+            <RotationSpeed>0.0004</RotationSpeed>
+            <ElevationSpeed>0.0004 </ElevationSpeed>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <MinFov>0.1</MinFov>
+            <MaxFov>1.04719755</MaxFov>
+            <DestroyEffect>BlockDestroyedExplosion_Large</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <PCU>275</PCU>
+            <IsAirTight>false</IsAirTight>
+            <AmmoPullAmountPerTick>2</AmmoPullAmountPerTick>
+            <InventoryFillFactorMin>.25</InventoryFillFactorMin>
+            <InventoryFillFactorMax>.5</InventoryFillFactorMax>
+            <TieredUpdateTimes>
+                <unsignedInt>10</unsignedInt>
+                <unsignedInt>0</unsignedInt>
+            </TieredUpdateTimes>
+            <TargetingGroups>
+                <string>Weapons</string>
+            </TargetingGroups>
+            <UpCameraOffset>1.0</UpCameraOffset>
+            <ForwardCameraOffset>0.2</ForwardCameraOffset>
+            <DLC>Warfare3</DLC>
+        </Definition>
+        
+                <Definition xsi:type="MyObjectBuilder_LargeTurretBaseDefinition">
+            <Id>
+                <TypeId>LargeMissileTurret</TypeId>
+                <SubtypeId>SmallBlockMediumCalibreTurretType2</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_MediumCalibreTurretType2</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\SmallBlockMediumCalibreTurretType2.dds</Icon>
+            <Description>Description_MediumCalibreGun</Description>
+            <CubeSize>Small</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <PlaceDecals>false</PlaceDecals>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="7" y="5" z="7" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Small\AssaultTurretReskin.mwm</Model>
+            <UseModelIntersection>true</UseModelIntersection>
+            <Components>
+                <Component Subtype="SteelPlate" Count="25" />
+                <Component Subtype="Construction" Count="60" />
+                <Component Subtype="MetalGrid" Count="10" />
+                <Component Subtype="LargeTube" Count="6" />
+                <Component Subtype="Motor" Count="10" />
+                <Component Subtype="Computer" Count="20" />
+                <Component Subtype="Construction" Count="40" />
+                <Component Subtype="SteelPlate" Count="25" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Bottom" StartX="2" StartY="2" EndX="5" EndY="5" Default="true" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.43" File="Models\Cubes\Small\AssaultTurretReskinConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="1.0" File="Models\Cubes\Small\AssaultTurretReskinConstruction_2.mwm" />
+            </BuildProgressModels>
+            <VoxelPlacement>
+                <!--Possible settings Both,InVoxel,OutsideVoxel,Volumetric. If volumetric set than MaxAllowed and MinAllowed will be used.-->
+                <StaticMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0</MinAllowed>
+                </StaticMode>
+                <DynamicMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0.01</MinAllowed>
+                </DynamicMode>
+            </VoxelPlacement>
+            <BlockPairName>MediumCalibreTurretType2</BlockPairName>
+            <MirroringY>Z</MirroringY>
+            <MirroringZ>Y</MirroringZ>
+            <EdgeType>Light</EdgeType>
+            <BuildTimeSeconds>40</BuildTimeSeconds>
+            <OverlayTexture>Textures\GUI\Screens\turret_overlay.dds</OverlayTexture>
+            <WeaponDefinitionId Subtype="SmallMediumCalibreTurret" />
+            <EnabledTargetingOptions>LargeShips SmallShips Stations Enemies</EnabledTargetingOptions>
+            <HiddenTargetingOptions>Asteroids Missiles Friends</HiddenTargetingOptions>
+            <InventoryMaxVolume>0.09</InventoryMaxVolume>
+            <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
+            <DamagedSound>ParticleWeapExpl</DamagedSound>
+            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <MinElevationDegrees>-10</MinElevationDegrees>
+            <MaxElevationDegrees>50</MaxElevationDegrees>
+            <MinAzimuthDegrees>-180</MinAzimuthDegrees>
+            <MaxAzimuthDegrees>180</MaxAzimuthDegrees>
+            <IdleRotation>true</IdleRotation>
+            <MaxRangeMeters>600</MaxRangeMeters>
+            <RotationSpeed>0.0008</RotationSpeed>
+            <ElevationSpeed>0.0008 </ElevationSpeed>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <MinFov>0.1</MinFov>
+            <MaxFov>1.04719755</MaxFov>
+            <DestroyEffect>BlockDestroyedExplosion_Large</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <PCU>275</PCU>
+            <IsAirTight>false</IsAirTight>
+            <AmmoPullAmountPerTick>2</AmmoPullAmountPerTick>
+            <InventoryFillFactorMin>.25</InventoryFillFactorMin>
+            <InventoryFillFactorMax>.5</InventoryFillFactorMax>
+            <TieredUpdateTimes>
+                <unsignedInt>10</unsignedInt>
+                <unsignedInt>0</unsignedInt>
+            </TieredUpdateTimes>
+            <TargetingGroups>
+                <string>Weapons</string>
+            </TargetingGroups>
+            <UpCameraOffset>0.5</UpCameraOffset>
+            <ForwardCameraOffset>0.6</ForwardCameraOffset>
+            <DLC>Warfare3</DLC>
+        </Definition>
+
+        <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
+            <Id>
+                <TypeId>SmallMissileLauncherReload</TypeId>
+                <SubtypeId>SmallBlockMediumCalibreGunType2</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_MediumCalibreGunType2</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\SmallBlockMediumCalibreGunType2.dds</Icon>
+            <Description>Description_MediumCalibreGun</Description>
+            <CubeSize>Small</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="9" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Small\AssaultCannonReskin.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="10" />
+                <Component Subtype="Construction" Count="10" />
+                <Component Subtype="MetalGrid" Count="5" />
+                <Component Subtype="LargeTube" Count="10" />
+                <Component Subtype="Computer" Count="1" />
+                <Component Subtype="SteelPlate" Count="15" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Left" StartX="5" StartY="0" EndX="8.9" EndY="1" />
+                <MountPoint Side="Top" StartX="0" StartY="1" EndX="1" EndY="3" />
+                <MountPoint Side="Bottom" StartX="0" StartY="5" EndX="1" EndY="8.9" />
+                <MountPoint Side="Right" StartX="0.1" StartY="0" EndX="4" EndY="1" />
+                <MountPoint Side="Back" StartX="0.1" StartY="0.1" EndX="0.9" EndY="0.9" Default="true" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.50" File="Models\Cubes\Small\AssaultCannonReskinConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Small\AssaultCannonReskinConstruction_2.mwm" />
+            </BuildProgressModels>
+            <MirroringY>Z</MirroringY>
+            <MirroringZ>Y</MirroringZ>
+            <BlockPairName>MediumCalibreGunType2</BlockPairName>
+            <Center x="0" y="0" z="7" />
+            <BuildTimeSeconds>26</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <WeaponDefinitionId Subtype="SmallMediumCalibreGun" />
+            <LaserPointerEnabled>false</LaserPointerEnabled>
+            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <InventoryMaxVolume>0.09</InventoryMaxVolume>
+            <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
+            <DamagedSound>ParticleWeapExpl</DamagedSound>
+            <DestroyEffect>BlockDestroyedExplosion_Large</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <PCU>70</PCU>
+            <TargetingGroups>
+                <string>Weapons</string>
+            </TargetingGroups>
+            <DestroyEffectOffset>
+                <X>0</X>
+                <Y>0</Y>
+                <Z>1.5</Z>
+            </DestroyEffectOffset>
+            <DamageEffectOffset>
+                <X>0</X>
+                <Y>0</Y>
+                <Z>1.5</Z>
+            </DamageEffectOffset>
+            <DLC>Warfare3</DLC>
+        </Definition>
+
+        <Definition xsi:type="MyObjectBuilder_LargeTurretBaseDefinition">
+            <Id>
+                <TypeId>LargeGatlingTurret</TypeId>
+                <SubtypeId>AutoCannonTurretType2</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_AutoCannonTurretType2</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\AutoCannonTurretType2.dds</Icon>
+            <Description>Description_AutoCannonTurret</Description>
+            <CubeSize>Small</CubeSize>
+            <PlaceDecals>false</PlaceDecals>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="5" y="4" z="5" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Small\AutocannonTurretReskin_Base.mwm</Model>
+            <UseModelIntersection>true</UseModelIntersection>
+            <Components>
+                <Component Subtype="SteelPlate" Count="10" />
+                <Component Subtype="Construction" Count="30" />
+                <Component Subtype="MetalGrid" Count="6" />
+                <Component Subtype="SmallTube" Count="4" />
+                <Component Subtype="Motor" Count="4" />
+                <Component Subtype="Computer" Count="10" />
+                <Component Subtype="Construction" Count="10" />
+                <Component Subtype="SteelPlate" Count="10" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Bottom" StartX="1.4" StartY="1.4" EndX="3.6" EndY="3.6" Default="true" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.5" File="Models\Cubes\Small\AutocannonTurretReskinConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="1.0" File="Models\Cubes\Small\AutocannonTurretReskinConstruction_2.mwm" />
+            </BuildProgressModels>
+            <VoxelPlacement>
+                <!--Possible settings Both,InVoxel,OutsideVoxel,Volumetric. If volumetric set than MaxAllowed and MinAllowed will be used.-->
+                <StaticMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0</MinAllowed>
+                </StaticMode>
+                <DynamicMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0.01</MinAllowed>
+                </DynamicMode>
+            </VoxelPlacement>
+            <BlockPairName>AutoCannonTurretType2</BlockPairName>
+            <MirroringY>Z</MirroringY>
+            <MirroringZ>Y</MirroringZ>
+            <EdgeType>Light</EdgeType>
+            <BuildTimeSeconds>26</BuildTimeSeconds>
+            <OverlayTexture>Textures\GUI\Screens\turret_overlay.dds</OverlayTexture>
+            <WeaponDefinitionId Subtype="AutocannonTurret" />
+            <EnabledTargetingOptions>LargeShips SmallShips Players Stations Asteroids Missiles Enemies</EnabledTargetingOptions>
+            <HiddenTargetingOptions>Friends</HiddenTargetingOptions>
+            <InventoryMaxVolume>0.072</InventoryMaxVolume>
+            <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
+            <DamagedSound>ParticleWeapExpl</DamagedSound>
+            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <MinElevationDegrees>-10</MinElevationDegrees>
+            <MaxElevationDegrees>180</MaxElevationDegrees>
+            <MinAzimuthDegrees>-180</MinAzimuthDegrees>
+            <MaxAzimuthDegrees>180</MaxAzimuthDegrees>
+            <RotationSpeed>0.001</RotationSpeed>
+            <ElevationSpeed>0.001 </ElevationSpeed>
+            <IdleRotation>true</IdleRotation>
+            <MaxRangeMeters>600</MaxRangeMeters>
+            <MinFov>0.1</MinFov>
+            <MaxFov>1.04719755</MaxFov>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <DestroyEffect>BlockDestroyedExplosion_Small</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <PCU>225</PCU>
+            <AmmoPullAmountPerTick>3</AmmoPullAmountPerTick>
+            <InventoryFillFactorMin>.25</InventoryFillFactorMin>
+            <InventoryFillFactorMax>.5</InventoryFillFactorMax>
+            <TieredUpdateTimes>
+                <unsignedInt>10</unsignedInt>
+                <unsignedInt>0</unsignedInt>
+            </TieredUpdateTimes>
+            <TargetingGroups>
+                <string>Weapons</string>
+            </TargetingGroups>
+            <SubpartPairing>
+                <dictionary>
+                    <item>
+                        <Key>Base1</Key>
+                        <Value>AutocannonTurret_Base1</Value>
+                    </item>
+                    <item>
+                        <Key>Base2</Key>
+                        <Value>AutocannonTurret_Base1/AutocannonTurret_Barrel</Value>
+                    </item>
+                    <item>
+                        <Key>Barrel</Key>
+                        <Value>AutocannonTurret_Base1/AutocannonTurret_Barrel</Value>
+                    </item>
+                </dictionary>
+            </SubpartPairing>
+            <MuzzleProjectileDummyName>muzzle_missile_001</MuzzleProjectileDummyName>
+            <CameraDummyName>muzzle_projectile</CameraDummyName>
+            <IsAirTight>false</IsAirTight>
+            <DLC>Warfare3</DLC>
+        </Definition>
+
+        <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
+            <Id>
+                <TypeId>SmallGatlingGun</TypeId>
+                <SubtypeId>SmallBlockAutocannonType2</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_AutocannonType2</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\SmallBlockAutocannonType2.dds</Icon>
+            <Description>Description_Autocannon</Description>
+            <CubeSize>Small</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="5" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Small\AutoCannonReskin.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="Construction" Count="2" />
+                <Component Subtype="MetalGrid" Count="2" />
+                <Component Subtype="SmallTube" Count="2" />
+                <Component Subtype="Motor" Count="1" />
+                <Component Subtype="Computer" Count="1" />
+                <Component Subtype="SteelPlate" Count="4" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Left" StartX="3.5" StartY="0" EndX="5" EndY="1" />
+                <MountPoint Side="Left" StartX="3" StartY="0" EndX="3.5" EndY="0.5" />
+                <MountPoint Side="Top" StartX="0" StartY="0" EndX="1" EndY="1" />
+                <MountPoint Side="Bottom" StartX="0" StartY="3" EndX="1" EndY="5" />
+                <MountPoint Side="Right" StartX="0" StartY="0" EndX="1.5" EndY="1" />
+                <MountPoint Side="Right" StartX="1.5" StartY="0" EndX="2" EndY="0.5" />
+                <MountPoint Side="Back" StartX="0" StartY="0" EndX="1" EndY="1" Default="true" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.50" File="Models\Cubes\Small\AutocannonReskinConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Small\AutocannonReskinConstruction_2.mwm" />
+            </BuildProgressModels>
+            <MirroringY>Z</MirroringY>
+            <MirroringZ>Y</MirroringZ>
+            <BlockPairName>AutocannonType2</BlockPairName>
+            <Center x="0" y="0" z="4" />
+            <BuildTimeSeconds>14</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <WeaponDefinitionId Subtype="Autocannon" />
+            <LaserPointerEnabled>false</LaserPointerEnabled>
+            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <InventoryMaxVolume>0.072</InventoryMaxVolume>
+            <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
+            <DamagedSound>ParticleWeapExpl</DamagedSound>
+            <DestroyEffect>BlockDestroyedExplosion_Small</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <PCU>70</PCU>
+            <TargetingGroups>
+                <string>Weapons</string>
+            </TargetingGroups>
+            <DestroyEffectOffset>
+                <X>0</X>
+                <Y>0</Y>
+                <Z>1</Z>
+            </DestroyEffectOffset>
+            <DamageEffectOffset>
+                <X>0</X>
+                <Y>0</Y>
+                <Z>1</Z>
+            </DamageEffectOffset>
+            <DLC>Warfare3</DLC>
+        </Definition>
+
+        <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
+            <Id>
+                <TypeId>SmallMissileLauncher</TypeId>
+                <SubtypeId>LargeInsetFlareLauncher</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_InsetFlareLauncher</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\LargeInsetFlareLauncher.dds</Icon>
+            <Description>Description_LargeFlareLauncher</Description>
+            <CubeSize>Large</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Large\Inset_FlareLauncher.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="10" />
+                <Component Subtype="Construction" Count="10" />
+                <Component Subtype="LargeTube" Count="10" />
+                <Component Subtype="Computer" Count="4" />
+                <Component Subtype="SteelPlate" Count="10" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="1.0" EndY="1.0" />
+                <MountPoint Side="Top" StartX="0" StartY="0" EndX="1.0" EndY="1.0" />
+                <MountPoint Side="Front" StartX="0" StartY="0" EndX="0.2" EndY="1.0" />
+                <MountPoint Side="Front" StartX="0.8" StartY="0" EndX="1.0" EndY="1.0" />
+                <MountPoint Side="Front" StartX="0.2" StartY="0.9" EndX="0.8" EndY="1.0" />
+                <MountPoint Side="Front" StartX="0.2" StartY="0" EndX="0.8" EndY="0.1" />
+                <MountPoint Side="Back" StartX="0" StartY="0" EndX="1.0" EndY="1.0" Default="true" />
+                <MountPoint Side="Right" StartX="0" StartY="0" EndX="1.0" EndY="1.0" />
+                <MountPoint Side="Left" StartX="0" StartY="0" EndX="1.0" EndY="1.0" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.33" File="Models\Cubes\Large\Inset_FlareLauncherConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="0.66" File="Models\Cubes\Large\Inset_FlareLauncherConstruction_2.mwm" />
+                <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Large\Inset_FlareLauncherConstruction_3.mwm" />
+            </BuildProgressModels>
+            <BlockPairName>InsetFlareLauncher</BlockPairName>
+            <MirroringX>Z</MirroringX>
+            <MirroringZ>X</MirroringZ>
+            <Center x="0" y="0" z="0" />
+            <BuildTimeSeconds>12</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <WeaponDefinitionId Subtype="LargeFlareLauncher" />
+            <LaserPointerEnabled>false</LaserPointerEnabled>
+            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <InventoryMaxVolume>0.032</InventoryMaxVolume>
+            <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
+            <DamagedSound>ParticleWeapExpl</DamagedSound>
+            <DestroyEffect>BlockDestroyedExplosion_Small</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <TargetingGroups>
+            </TargetingGroups>
+            <IsAirTight>true</IsAirTight>
+            <PCU>135</PCU>
+            <DLC>Warfare3</DLC>
+        </Definition>
+
+        <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
+            <Id>
+                <TypeId>SmallMissileLauncher</TypeId>
+                <SubtypeId>SmallInsetFlareLauncher</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_InsetFlareLauncher</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\SmallInsetFlareLauncher.dds</Icon>
+            <Description>Description_LargeFlareLauncher</Description>
+            <CubeSize>Small</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Small\Inset_FlareLauncher.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="1" />
+                <Component Subtype="Construction" Count="1" />
+                <Component Subtype="LargeTube" Count="3" />
+                <Component Subtype="Computer" Count="1" />
+                <Component Subtype="SteelPlate" Count="1" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="1.0" EndY="1.0" />
+                <MountPoint Side="Top" StartX="0" StartY="0" EndX="1.0" EndY="1.0" />
+                <MountPoint Side="Front" StartX="0" StartY="0" EndX="0.2" EndY="1.0" />
+                <MountPoint Side="Front" StartX="0.8" StartY="0" EndX="1.0" EndY="1.0" />
+                <MountPoint Side="Front" StartX="0.2" StartY="0.9" EndX="0.8" EndY="1.0" />
+                <MountPoint Side="Front" StartX="0.2" StartY="0" EndX="0.8" EndY="0.1" />
+                <MountPoint Side="Back" StartX="0" StartY="0" EndX="1.0" EndY="1.0" Default="true" />
+                <MountPoint Side="Right" StartX="0" StartY="0" EndX="1.0" EndY="1.0" />
+                <MountPoint Side="Left" StartX="0" StartY="0" EndX="1.0" EndY="1.0" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.50" File="Models\Cubes\Small\Inset_FlareLauncherConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Small\Inset_FlareLauncherConstruction_2.mwm" />
+            </BuildProgressModels>
+            <BlockPairName>InsetFlareLauncher</BlockPairName>
+            <MirroringX>Z</MirroringX>
+            <MirroringZ>X</MirroringZ>
+            <Center x="0" y="0" z="0" />
+            <BuildTimeSeconds>6</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <WeaponDefinitionId Subtype="SmallFlareLauncher" />
+            <LaserPointerEnabled>false</LaserPointerEnabled>
+            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <InventoryMaxVolume>0.006</InventoryMaxVolume>
+            <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
+            <DamagedSound>ParticleWeapExpl</DamagedSound>
+            <DestroyEffect>BlockDestroyedExplosion_Small</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <TargetingGroups>
+            </TargetingGroups>
+            <IsAirTight>true</IsAirTight>
+            <PCU>135</PCU>
+            <DLC>Warfare3</DLC>
+        </Definition>
+
+        <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
+            <Id>
+                <TypeId>SmallMissileLauncher</TypeId>
+                <SubtypeId>LargeBlockTorpedoLauncher</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_TorpedoLauncher</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\LargeBlockTorpedoLauncher.dds</Icon>
+            <Description>Description_TorpedoLauncher</Description>
+            <CubeSize>Large</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="2" z="3" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Large\TorpedoLauncher.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="150" />
+                <Component Subtype="Construction" Count="100" />
+                <Component Subtype="MetalGrid" Count="50" />
+                <Component Subtype="LargeTube" Count="40" />
+                <Component Subtype="Motor" Count="10" />
+                <Component Subtype="Computer" Count="20" />
+                <Component Subtype="SteelPlate" Count="150" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Top" StartX="0" StartY="0" EndX="1" EndY="3" />
+                <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="1" EndY="1" />
+                <MountPoint Side="Bottom" StartX="0" StartY="2.7" EndX="1" EndY="3" />
+                <MountPoint Side="Front" StartX="0" StartY="0" EndX="1" EndY="0.2" />
+                <MountPoint Side="Front" StartX="0" StartY="1.5" EndX="1" EndY="2" />
+                <MountPoint Side="Front" StartX="0" StartY="0.2" EndX="0.2" EndY="1.5" />
+                <MountPoint Side="Front" StartX="0.8" StartY="0.2" EndX="1" EndY="1.5" />
+                <MountPoint Side="Front" StartX="0" StartY="0" EndX="1" EndY="2" Enabled="false"/>
+                <MountPoint Side="Back" StartX="0" StartY="0" EndX="1" EndY="2" Default="true" />
+                <MountPoint Side="Left" StartX="0" StartY="1" EndX="3.0" EndY="2" />
+                <MountPoint Side="Left" StartX="0" StartY="0" EndX="1.1" EndY="1" />
+                <MountPoint Side="Left" StartX="1.1" StartY="0.6" EndX="2.3" EndY="1" />
+                <MountPoint Side="Left" StartX="2.3" StartY="0" EndX="3" EndY="1" />
+                <MountPoint Side="Right" StartX="0" StartY="1" EndX="3.0" EndY="2" />
+                <MountPoint Side="Right" StartX="0" StartY="0" EndX="0.7" EndY="1" />
+                <MountPoint Side="Right" StartX="0.7" StartY="0.6" EndX="1.9" EndY="1" />
+                <MountPoint Side="Right" StartX="1.9" StartY="0" EndX="3" EndY="1" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.33" File="Models\Cubes\Large\TorpedoLauncherConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="0.66" File="Models\Cubes\Large\TorpedoLauncherConstruction_2.mwm" />
+                <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Large\TorpedoLauncherConstruction_3.mwm" />
+            </BuildProgressModels>
+            <BlockPairName>TorpedoLauncher</BlockPairName>
+            <MirroringY>Z</MirroringY>
+            <MirroringZ>Y</MirroringZ>
+            <Center x="0" y="0" z="2" />
+            <BuildTimeSeconds>60</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <WeaponDefinitionId Subtype="LargeTorpedoLauncher" />
+            <LaserPointerEnabled>false</LaserPointerEnabled>
+            <TargetingSubsystemEnabled>true</TargetingSubsystemEnabled>
+            <TargetLockRequirementEnabled>true</TargetLockRequirementEnabled>
+            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <InventoryMaxVolume>1.4</InventoryMaxVolume>
+            <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
+            <DamagedSound>ParticleWeapExpl</DamagedSound>
+            <DamageEffectOffset>
+                <X>0</X>
+                <Y>-1</Y>
+                <Z>-0.6</Z>
+            </DamageEffectOffset>
+            <DestroyEffect>BlockDestroyedExplosion_Small</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <PCU>70</PCU>
+            <TargetingGroups>
+                <string>Weapons</string>
+            </TargetingGroups>
+        </Definition>
+        
+        <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
+            <Id>
+                <TypeId>SmallMissileLauncher</TypeId>
+                <SubtypeId>SmallBlockTorpedoLauncher</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_TorpedoLauncher</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\TorpedoLauncher_SGrid.dds</Icon>
+            <Description>Description_TorpedoLauncher</Description>
+            <CubeSize>Small</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="2" y="2" z="10" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Small\TorpedoLauncher.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="15" />
+                <Component Subtype="Construction" Count="20" />
+                <Component Subtype="MetalGrid" Count="5" />
+                <Component Subtype="LargeTube" Count="5" />
+                <Component Subtype="Motor" Count="2" />
+                <Component Subtype="Computer" Count="10" />
+                <Component Subtype="SteelPlate" Count="15" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Top" StartX="0" StartY="0.2" EndX="2" EndY="10" />
+                <MountPoint Side="Bottom" StartX="0" StartY="2.5" EndX="2" EndY="9.8" />
+                <MountPoint Side="Bottom" StartX="0" StartY="1" EndX="0.2" EndY="2.5" />
+                <MountPoint Side="Bottom" StartX="1.8" StartY="1" EndX="2" EndY="2.5" />
+                <MountPoint Side="Front" StartX="0" StartY="1" EndX="0.2" EndY="2" />
+                <MountPoint Side="Front" StartX="1.8" StartY="1" EndX="2" EndY="2" />
+                <MountPoint Side="Front" StartX="0.2" StartY="1.8" EndX="1.8" EndY="2" />
+                <MountPoint Side="Back" StartX="0.1" StartY="0.1" EndX="1.9" EndY="1.9" />
+                <MountPoint Side="Back" StartX="0" StartY="0" EndX="2" EndY="2" Enabled="false"/>
+                <MountPoint Side="Left" StartX="1" StartY="0" EndX="9.8" EndY="2" />
+                <MountPoint Side="Left" StartX="0" StartY="1" EndX="1" EndY="2" />
+                <MountPoint Side="Left" StartX="0.5" StartY="0.5" EndX="1" EndY="1" />
+                <MountPoint Side="Right" StartX="0.2" StartY="0" EndX="9" EndY="2" />
+                <MountPoint Side="Right" StartX="9" StartY="1" EndX="10" EndY="2" />
+                <MountPoint Side="Right" StartX="9" StartY="0.5" EndX="9.5" EndY="1" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.50" File="Models\Cubes\Small\TorpedoLauncherConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Small\TorpedoLauncherConstruction_2.mwm" />
+            </BuildProgressModels>
+            <BlockPairName>TorpedoLauncher</BlockPairName>
+            <MirroringX>OffsetX</MirroringX>
+            <MirroringY>Z</MirroringY>
+            <MirroringZ>YThenOffsetXOdd</MirroringZ>
+            <Center x="0" y="0" z="3" />
+            <BuildTimeSeconds>30</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <WeaponDefinitionId Subtype="SmallTorpedoLauncher" />
+            <LaserPointerEnabled>false</LaserPointerEnabled>
+            <TargetingSubsystemEnabled>true</TargetingSubsystemEnabled>
+            <TargetLockRequirementEnabled>true</TargetLockRequirementEnabled>
+            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <InventoryMaxVolume>0.35</InventoryMaxVolume>
+            <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
+            <DamagedSound>ParticleWeapExpl</DamagedSound>
+            <DamageEffectOffset>
+                <X>0</X>
+                <Y>0</Y>
+                <Z>-1.5</Z>
+            </DamageEffectOffset>
+            <DestroyEffect>BlockDestroyedExplosion_Small</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <PCU>70</PCU>
+            <TargetingGroups>
+                <string>Weapons</string>
+            </TargetingGroups>
+        </Definition>
+
     </CubeBlocks>
 </Definitions>

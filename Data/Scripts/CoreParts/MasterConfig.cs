@@ -25,9 +25,12 @@ namespace Scripts
                             LargeInteriorTurret,
                             SmallBlockAutocannon,
                             AutoCannonTurret,
+                            AutoCannonTurretType2,
                             LargeBlockAssaultCannonTurret,
+                            LargeBlockAssaultCannonTurretType2,
                             SmallBlockAssaultCannon,
                             SmallBlockAssaultCannonTurret,
+                            SmallBlockAssaultCannonTurretType2,
                             LargeBlockArtillery,
                             LargeBlockArtilleryTurret,
                             LargeBlockRailgun,
@@ -35,7 +38,9 @@ namespace Scripts
                             LargeSearchlight,
                             SmallSearchlight,
                             LargeFlare,
-                            SmallFlare
+                            LargeInsetFlare,
+                            SmallFlare,
+                            SmallInsetFlare
                             );
         }
     }

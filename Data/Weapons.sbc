@@ -236,7 +236,7 @@
         <Weapon>
             <Id>
                 <TypeId>WeaponDefinition</TypeId>
-                <SubtypeId>AutocannonTurret</SubtypeId>
+                <SubtypeId>AutoCannonTurret</SubtypeId>
             </Id>
             <ProjectileAmmoData />
             <AmmoMagazines>
@@ -266,6 +266,128 @@
             </AmmoMagazines>
         </Weapon>
 
+        <!-- Warfare 3 stuff -->
+
+        <Weapon>
+            <Id>
+                <TypeId>WeaponDefinition</TypeId>
+                <SubtypeId>LargeCalibreTurretType2</SubtypeId>
+            </Id>
+            <ProjectileAmmoData />
+            <AmmoMagazines>
+                <AmmoMagazine Subtype="Energy" />
+            </AmmoMagazines>
+        </Weapon>
+
+        <Weapon>
+            <Id>
+                <TypeId>WeaponDefinition</TypeId>
+                <SubtypeId>LargeCalibreGunType2</SubtypeId>
+            </Id>
+            <ProjectileAmmoData />
+            <AmmoMagazines>
+                <AmmoMagazine Subtype="Energy" />
+            </AmmoMagazines>
+        </Weapon>
+
+        <Weapon>
+            <Id>
+                <TypeId>WeaponDefinition</TypeId>
+                <SubtypeId>LargeBlockMediumCalibreTurretType2</SubtypeId>
+            </Id>
+            <ProjectileAmmoData />
+            <AmmoMagazines>
+                <AmmoMagazine Subtype="Energy" />
+            </AmmoMagazines>
+        </Weapon>
+
+        <Weapon>
+            <Id>
+                <TypeId>WeaponDefinition</TypeId>
+                <SubtypeId>SmallBlockMediumCalibreTurretType2</SubtypeId>
+            </Id>
+            <ProjectileAmmoData />
+            <AmmoMagazines>
+                <AmmoMagazine Subtype="Energy" />
+            </AmmoMagazines>
+        </Weapon>
+
+        <Weapon>
+            <Id>
+                <TypeId>WeaponDefinition</TypeId>
+                <SubtypeId>SmallBlockMediumCalibreGunType2</SubtypeId>
+            </Id>
+            <ProjectileAmmoData />
+            <AmmoMagazines>
+                <AmmoMagazine Subtype="Energy" />
+            </AmmoMagazines>
+        </Weapon>
+
+        <Weapon>
+            <Id>
+                <TypeId>WeaponDefinition</TypeId>
+                <SubtypeId>AutoCannonTurretType2</SubtypeId>
+            </Id>
+            <ProjectileAmmoData />
+            <AmmoMagazines>
+                <AmmoMagazine Subtype="Energy" />
+            </AmmoMagazines>
+        </Weapon>
+
+        <Weapon>
+            <Id>
+                <TypeId>WeaponDefinition</TypeId>
+                <SubtypeId>SmallBlockAutocannonType2</SubtypeId>
+            </Id>
+            <ProjectileAmmoData />
+            <AmmoMagazines>
+                <AmmoMagazine Subtype="Energy" />
+            </AmmoMagazines>
+        </Weapon>
+
+        <Weapon>
+            <Id>
+                <TypeId>WeaponDefinition</TypeId>
+                <SubtypeId>LargeInsetFlareLauncher</SubtypeId>
+            </Id>
+            <ProjectileAmmoData />
+            <AmmoMagazines>
+                <AmmoMagazine Subtype="Energy" />
+            </AmmoMagazines>
+        </Weapon>
+
+        <Weapon>
+            <Id>
+                <TypeId>WeaponDefinition</TypeId>
+                <SubtypeId>SmallInsetFlareLauncher</SubtypeId>
+            </Id>
+            <ProjectileAmmoData />
+            <AmmoMagazines>
+                <AmmoMagazine Subtype="Energy" />
+            </AmmoMagazines>
+        </Weapon>
+
+        <Weapon>
+            <Id>
+                <TypeId>WeaponDefinition</TypeId>
+                <SubtypeId>LargeBlockTorpedoLauncher</SubtypeId>
+            </Id>
+            <ProjectileAmmoData />
+            <AmmoMagazines>
+                <AmmoMagazine Subtype="Energy" />
+            </AmmoMagazines>
+        </Weapon>
+
+        <Weapon>
+            <Id>
+                <TypeId>WeaponDefinition</TypeId>
+                <SubtypeId>SmallBlockTorpedoLauncher</SubtypeId>
+            </Id>
+            <ProjectileAmmoData />
+            <AmmoMagazines>
+                <AmmoMagazine Subtype="Energy" />
+            </AmmoMagazines>
+        </Weapon>
     </Weapons>
 
 </Definitions>

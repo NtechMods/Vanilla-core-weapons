@@ -15,10 +15,17 @@
                 <Block Type="MyObjectBuilder_SmallGatlingGun" Subtype="" />
                 <Block Type="MyObjectBuilder_SmallGatlingGun" Subtype="SmallGatlingGunWarfare2" />
                 <Block Type="MyObjectBuilder_SmallGatlingGun" Subtype="SmallBlockAutocannon" />
+                <Block Type="MyObjectBuilder_SmallGatlingGun" Subtype="SmallBlockAutocannonType2" />
                 <Block Type="MyObjectBuilder_ConveyorSorter" Subtype="SmallRailgun" />
                 <Block Type="MyObjectBuilder_ConveyorSorter" Subtype="LargeRailgun" />
                 <Block Type="MyObjectBuilder_SmallMissileLauncher" Subtype="LargeBlockLargeCalibreGun" />
                 <Block Type="MyObjectBuilder_SmallMissileLauncherReload" Subtype="SmallBlockMediumCalibreGun" />
+                <Block Type="MyObjectBuilder_SmallMissileLauncher" Subtype="LargeBlockTorpedoLauncher" />
+                <Block Type="MyObjectBuilder_SmallMissileLauncher" Subtype="SmallBlockTorpedoLauncher" />
+                <Block Type="MyObjectBuilder_SmallMissileLauncher" Subtype="LargeBlockLargeCalibreGunType2" />
+                <Block Type="MyObjectBuilder_SmallMissileLauncher" Subtype="LargeInsetFlareLauncher" />
+                <Block Type="MyObjectBuilder_SmallMissileLauncher" Subtype="SmallInsetFlareLauncher" />
+                <Block Type="MyObjectBuilder_SmallMissileLauncherReload" Subtype="SmallBlockMediumCalibreGunType2" />
             </Blocks>
         </BlockVariantGroup>
 
@@ -29,18 +36,22 @@
             <Description>Description_BlockGroup_TurretGroup</Description>
             <Blocks>
                 <Block Type="MyObjectBuilder_LargeGatlingTurret" Subtype="" />
-                <Block Type="MyObjectBuilder_LargeGatlingTurret" Subtype="LargeGatlingTurretReskin" />
                 <Block Type="MyObjectBuilder_LargeGatlingTurret" Subtype="SmallGatlingTurret" />
+                <Block Type="MyObjectBuilder_LargeGatlingTurret" Subtype="LargeGatlingTurretReskin" />
                 <Block Type="MyObjectBuilder_LargeGatlingTurret" Subtype="SmallGatlingTurretReskin" />
                 <Block Type="MyObjectBuilder_LargeMissileTurret" Subtype="" />
-                <Block Type="MyObjectBuilder_LargeGatlingTurret" Subtype="SmallMissileTurretReskin" />
                 <Block Type="MyObjectBuilder_LargeMissileTurret" Subtype="SmallMissileTurret" />
+                <Block Type="MyObjectBuilder_LargeMissileTurret" Subtype="LargeMissileTurretReskin" />
                 <Block Type="MyObjectBuilder_LargeMissileTurret" Subtype="SmallMissileTurretReskin" />
+                <Block Type="MyObjectBuilder_LargeGatlingTurret" Subtype="AutoCannonTurret" />
+                <Block Type="MyObjectBuilder_LargeGatlingTurret" Subtype="AutoCannonTurretType2" />
                 <Block Type="MyObjectBuilder_LargeMissileTurret" Subtype="LargeCalibreTurret" />
+                <Block Type="MyObjectBuilder_LargeMissileTurret" Subtype="LargeCalibreTurretType2" />
                 <Block Type="MyObjectBuilder_LargeMissileTurret" Subtype="LargeBlockMediumCalibreTurret" />
                 <Block Type="MyObjectBuilder_LargeMissileTurret" Subtype="SmallBlockMediumCalibreTurret" />
+                <Block Type="MyObjectBuilder_LargeMissileTurret" Subtype="LargeBlockMediumCalibreTurretType2" />
+                <Block Type="MyObjectBuilder_LargeMissileTurret" Subtype="SmallBlockMediumCalibreTurretType2" />
                 <Block Type="MyObjectBuilder_InteriorTurret" Subtype="LargeInteriorTurret" />
-                <Block Type="MyObjectBuilder_LargeMissileTurret" Subtype="AutoCannonTurret" />
             </Blocks>
         </BlockVariantGroup>
 

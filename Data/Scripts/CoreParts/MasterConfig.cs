@@ -40,7 +40,9 @@ namespace Scripts
                             LargeFlare,
                             LargeInsetFlare,
                             SmallFlare,
-                            SmallInsetFlare
+                            SmallInsetFlare,
+                            LargeBlockTorpedoLauncher,
+                            SmallBlockTorpedoLauncher
                             );
         }
     }

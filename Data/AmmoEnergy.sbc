@@ -36,7 +36,32 @@
 			<Model>Models\Weapons\Ammo_Box.mwm</Model>
 			<PhysicalMaterial>Ammo</PhysicalMaterial>
 			<Capacity>800</Capacity>
-			<AmmoDefinitionId Subtype="LargeCaliber" />
+			<AmmoDefinitionId Subtype="Blank" />
+			<MinimumOfferAmount>50</MinimumOfferAmount>
+			<MaximumOfferAmount>500</MaximumOfferAmount>
+			<MinimumOrderAmount>100</MinimumOrderAmount>
+			<MaximumOrderAmount>2000</MaximumOrderAmount>
+			<CanPlayerOrder>true</CanPlayerOrder>
+		</AmmoMagazine>
+
+		<AmmoMagazine>
+			<Id>
+				<TypeId>AmmoMagazine</TypeId>
+				<SubtypeId>NATO_25x184mm</SubtypeId>
+			</Id>
+			<DisplayName>DisplayName_Item_NATO_25x184mm</DisplayName>
+			<Icon>Textures\GUI\Icons\ammo\Ammo_Box.dds</Icon>
+			<Size>
+				<X>0.25</X>
+				<Y>0.2</Y>
+				<Z>0.2</Z>
+			</Size>
+			<Mass>35</Mass>
+			<Volume>16</Volume>
+			<Model>Models\Weapons\Ammo_Box.mwm</Model>
+			<PhysicalMaterial>Ammo</PhysicalMaterial>
+			<Capacity>800</Capacity>
+			<AmmoDefinitionId Subtype="Blank" />
 			<MinimumOfferAmount>50</MinimumOfferAmount>
 			<MaximumOfferAmount>500</MaximumOfferAmount>
 			<MinimumOrderAmount>100</MinimumOrderAmount>

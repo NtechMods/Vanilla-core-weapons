@@ -1,7 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
     <CubeBlocks>
-
         <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
             <Id>
                 <TypeId>SmallMissileLauncher</TypeId>
@@ -53,7 +52,6 @@
             </TargetingGroups>
             <PCU>150</PCU>
         </Definition>
-
         <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
             <Id>
                 <TypeId>SmallMissileLauncher</TypeId>
@@ -104,196 +102,193 @@
             </TargetingGroups>
             <PCU>150</PCU>
         </Definition>
-        
-		<Definition xsi:type="MyObjectBuilder_SearchlightDefinition">
-			<Id>
-				<TypeId>Searchlight</TypeId>
-				<SubtypeId>SmallSearchlight</SubtypeId>
-			</Id>
-			<DisplayName>DisplayName_Block_Searchlight</DisplayName>
-			<Icon>Textures\GUI\Icons\Cubes\Small_Searchlight_Racing.dds</Icon>
-			<Description>Description_Searchlight</Description>
-			<CubeSize>Small</CubeSize>
-			<GuiVisible>false</GuiVisible>
-			<PlaceDecals>false</PlaceDecals>
-			<BlockTopology>TriangleMesh</BlockTopology>
-			<Size x="1" y="1" z="1" />
-			<ModelOffset x="0" y="0" z="0" />
-			<Model>Models\Cubes\Small\Searchlight.mwm</Model>
-			<UseModelIntersection>true</UseModelIntersection>
-			<Components>
-				<Component Subtype="SteelPlate" Count="1" />
-				<Component Subtype="Construction" Count="2" />
-				<Component Subtype="LargeTube" Count="1" />
-				<Component Subtype="Motor" Count="2" />
-				<Component Subtype="Computer" Count="5" />
-				<Component Subtype="Construction" Count="1" />
-				<Component Subtype="BulletproofGlass" Count="2" />
-			</Components>
-			<CriticalComponent Subtype="Computer" Index="0" />
-			<MountPoints>
-				<MountPoint Side="Bottom" StartX="0.1" StartY="0.1" EndX="0.9" EndY="0.9" />
-			</MountPoints>
-			<BuildProgressModels>
-				<Model BuildPercentUpperBound="0.5" File="Models\Cubes\Small\SearchlightConstruction_1.mwm" />
-				<Model BuildPercentUpperBound="1" File="Models\Cubes\Small\SearchlightConstruction_2.mwm" />
-			</BuildProgressModels>
-			<VoxelPlacement>
-				<!--Possible settings Both,InVoxel,OutsideVoxel,Volumetric. If volumetric set than MaxAllowed and MinAllowed will be used.-->
-				<StaticMode>
-					<PlacementMode>OutsideVoxel</PlacementMode>
-					<MaxAllowed>0.2</MaxAllowed>
-					<MinAllowed>0</MinAllowed>
-				</StaticMode>
-				<DynamicMode>
-					<PlacementMode>OutsideVoxel</PlacementMode>
-					<MaxAllowed>0.2</MaxAllowed>
-					<MinAllowed>0.01</MinAllowed>
-				</DynamicMode>
-			</VoxelPlacement>
-			<BlockPairName>Searchlight</BlockPairName>
-			<MirroringY>Z</MirroringY>
-			<MirroringZ>Y</MirroringZ>
-			<EdgeType>Light</EdgeType>
-			<BuildTimeSeconds>12</BuildTimeSeconds>
-			<HasInventory>false</HasInventory>
-			<OverlayTexture>Textures\GUI\Screens\camera_overlay.dds</OverlayTexture>
-			<WeaponDefinitionId Subtype="LargeInteriorTurret" />
-			<DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
-			<DamagedSound>ParticleElectrical</DamagedSound>
-			<ResourceSinkGroup>Utility</ResourceSinkGroup>
-			<RequiredPowerInput>0.0002</RequiredPowerInput>
-			<MinElevationDegrees>-40</MinElevationDegrees>
-			<MaxElevationDegrees>90</MaxElevationDegrees>
-			<MinAzimuthDegrees>-180</MinAzimuthDegrees>
-			<MaxAzimuthDegrees>180</MaxAzimuthDegrees>
-			<IdleRotation>false</IdleRotation>
-			<MaxRangeMeters>400</MaxRangeMeters>
-			<RotationSpeed>0.001</RotationSpeed>
-			<ElevationSpeed>0.001</ElevationSpeed>
-			<EmissiveColorPreset>Default</EmissiveColorPreset>
-			<MinFov>0.1</MinFov>
-			<MaxFov>1</MaxFov>
-			<DestroyEffect>BlockDestroyed_Medium</DestroyEffect>
-			<DestroySound>PoofExplosionCat2</DestroySound>
-			<PCU>50</PCU>
-			<IsAirTight>false</IsAirTight>
-			<TieredUpdateTimes>
-				<unsignedInt>10</unsignedInt>
-				<unsignedInt>0</unsignedInt>
-			</TieredUpdateTimes>
-			<LightRadius Min="1" Max="5" Default="5" />
-			<LightReflectorRadius Min="10" Max="600" Default="600" />
-			<LightFalloff Min="1" Max="3" Default="1.5" />
-			<LightIntensity Min="0.5" Max="5" Default="3" />
-			<Flare>SpotlightSmall</Flare>
-			<PointLightEmissiveMaterial>Emissive</PointLightEmissiveMaterial>
-			<SpotLightEmissiveMaterial>Emissive</SpotLightEmissiveMaterial>
-			<ReflectorThickness>1.5</ReflectorThickness>
-			<ReflectorTexture>Textures\Lights\reflector_small.dds</ReflectorTexture>
-			<ReflectorConeDegrees>52</ReflectorConeDegrees>
-			<LightDummyName>spotlight</LightDummyName>
-			<AiEnabled>false</AiEnabled>
-			<Range>0</Range>
-			<LightShaftOffset>-0.2</LightShaftOffset>
-			<DLC>Warfare2</DLC>
-		</Definition>
-		
-		<Definition xsi:type="MyObjectBuilder_SearchlightDefinition">
-			<Id>
-				<TypeId>Searchlight</TypeId>
-				<SubtypeId>LargeSearchlight</SubtypeId>
-			</Id>
-			<DisplayName>DisplayName_Block_Searchlight</DisplayName>
-			<Icon>Textures\GUI\Icons\Cubes\Large_Searchlight_Racing.dds</Icon>
-			<Description>Description_Searchlight</Description>
-			<CubeSize>Large</CubeSize>
-			<GuiVisible>false</GuiVisible>
-			<PlaceDecals>false</PlaceDecals>
-			<BlockTopology>TriangleMesh</BlockTopology>
-			<Size x="1" y="1" z="1" />
-			<ModelOffset x="0" y="0" z="0" />
-			<Model>Models\Cubes\Large\Searchlight.mwm</Model>
-			<UseModelIntersection>true</UseModelIntersection>
-			<Components>
-				<Component Subtype="SteelPlate" Count="5" />
-				<Component Subtype="Construction" Count="10" />
-				<Component Subtype="LargeTube" Count="2" />
-				<Component Subtype="Motor" Count="4" />
-				<Component Subtype="Computer" Count="5" />
-				<Component Subtype="Construction" Count="10" />
-				<Component Subtype="BulletproofGlass" Count="4" />
-			</Components>
-			<CriticalComponent Subtype="Computer" Index="0" />
-			<MountPoints>
-				<MountPoint Side="Bottom" StartX="0.1" StartY="0.1" EndX="0.9" EndY="0.9" />
-			</MountPoints>
-			<BuildProgressModels>
-				<Model BuildPercentUpperBound="0.33" File="Models\Cubes\Large\SearchlightConstruction_1.mwm" />
-				<Model BuildPercentUpperBound="0.66" File="Models\Cubes\Large\SearchlightConstruction_2.mwm" />
-				<Model BuildPercentUpperBound="1.00" File="Models\Cubes\Large\SearchlightConstruction_3.mwm" />
-			</BuildProgressModels>
-			<VoxelPlacement>
-				<!--Possible settings Both,InVoxel,OutsideVoxel,Volumetric. If volumetric set than MaxAllowed and MinAllowed will be used.-->
-				<StaticMode>
-					<PlacementMode>OutsideVoxel</PlacementMode>
-					<MaxAllowed>0.2</MaxAllowed>
-					<MinAllowed>0</MinAllowed>
-				</StaticMode>
-				<DynamicMode>
-					<PlacementMode>OutsideVoxel</PlacementMode>
-					<MaxAllowed>0.2</MaxAllowed>
-					<MinAllowed>0.01</MinAllowed>
-				</DynamicMode>
-			</VoxelPlacement>
-			<BlockPairName>Searchlight</BlockPairName>
-			<MirroringY>Z</MirroringY>
-			<MirroringZ>Y</MirroringZ>
-			<EdgeType>Light</EdgeType>
-			<BuildTimeSeconds>24</BuildTimeSeconds>
-			<HasInventory>false</HasInventory>
-			<OverlayTexture>Textures\GUI\Screens\camera_overlay.dds</OverlayTexture>
-			<WeaponDefinitionId Subtype="LargeInteriorTurret" />
-			<DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
-			<DamagedSound>ParticleElectrical</DamagedSound>
-			<ResourceSinkGroup>Utility</ResourceSinkGroup>
-			<RequiredPowerInput>0.001</RequiredPowerInput>
-			<MinElevationDegrees>-40</MinElevationDegrees>
-			<MaxElevationDegrees>90</MaxElevationDegrees>
-			<MinAzimuthDegrees>-180</MinAzimuthDegrees>
-			<MaxAzimuthDegrees>180</MaxAzimuthDegrees>
-			<IdleRotation>true</IdleRotation>
-			<MaxRangeMeters>600</MaxRangeMeters>
-			<RotationSpeed>0.0005</RotationSpeed>
-			<ElevationSpeed>0.0005</ElevationSpeed>
-			<EmissiveColorPreset>Default</EmissiveColorPreset>
-			<MinFov>0.1</MinFov>
-			<MaxFov>1</MaxFov>
-			<DestroyEffect>BlockDestroyed_Large</DestroyEffect>
-			<DestroySound>PoofExplosionCat3</DestroySound>
-			<PCU>50</PCU>
-			<IsAirTight>false</IsAirTight>
-			<TieredUpdateTimes>
-				<unsignedInt>10</unsignedInt>
-				<unsignedInt>0</unsignedInt>
-			</TieredUpdateTimes>
-			<LightRadius Min="2" Max="10" Default="5" />
-			<LightReflectorRadius Min="10" Max="800" Default="800" />
-			<LightFalloff Min="1" Max="3" Default="1.5" />
-			<LightIntensity Min="0.5" Max="5" Default="1" />
-			<Flare>SpotlightLarge</Flare>
-			<PointLightEmissiveMaterial>Emissive</PointLightEmissiveMaterial>
-			<SpotLightEmissiveMaterial>Emissive</SpotLightEmissiveMaterial>
-			<ReflectorThickness>7</ReflectorThickness>
-			<ReflectorTexture>Textures\Lights\reflector_large.dds</ReflectorTexture>
-			<ReflectorConeDegrees>52</ReflectorConeDegrees>
-			<LightDummyName>spotlight</LightDummyName>
-			<AiEnabled>false</AiEnabled>
-			<Range>0</Range>
-			<LightShaftOffset>-0.4</LightShaftOffset>
-			<DLC>Warfare2</DLC>
-		</Definition>
-
+        <Definition xsi:type="MyObjectBuilder_SearchlightDefinition">
+            <Id>
+                <TypeId>Searchlight</TypeId>
+                <SubtypeId>SmallSearchlight</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_Searchlight</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\Small_Searchlight_Racing.dds</Icon>
+            <Description>Description_Searchlight</Description>
+            <CubeSize>Small</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <PlaceDecals>false</PlaceDecals>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Small\Searchlight.mwm</Model>
+            <UseModelIntersection>true</UseModelIntersection>
+            <Components>
+                <Component Subtype="SteelPlate" Count="1" />
+                <Component Subtype="Construction" Count="2" />
+                <Component Subtype="LargeTube" Count="1" />
+                <Component Subtype="Motor" Count="2" />
+                <Component Subtype="Computer" Count="5" />
+                <Component Subtype="Construction" Count="1" />
+                <Component Subtype="BulletproofGlass" Count="2" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Bottom" StartX="0.1" StartY="0.1" EndX="0.9" EndY="0.9" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.5" File="Models\Cubes\Small\SearchlightConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="1" File="Models\Cubes\Small\SearchlightConstruction_2.mwm" />
+            </BuildProgressModels>
+            <VoxelPlacement>
+                <!--Possible settings Both,InVoxel,OutsideVoxel,Volumetric. If volumetric set than MaxAllowed and MinAllowed will be used.-->
+                <StaticMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0</MinAllowed>
+                </StaticMode>
+                <DynamicMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0.01</MinAllowed>
+                </DynamicMode>
+            </VoxelPlacement>
+            <BlockPairName>Searchlight</BlockPairName>
+            <MirroringY>Z</MirroringY>
+            <MirroringZ>Y</MirroringZ>
+            <EdgeType>Light</EdgeType>
+            <BuildTimeSeconds>12</BuildTimeSeconds>
+            <HasInventory>false</HasInventory>
+            <OverlayTexture>Textures\GUI\Screens\camera_overlay.dds</OverlayTexture>
+            <WeaponDefinitionId Subtype="LargeInteriorTurret" />
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.0002</RequiredPowerInput>
+            <MinElevationDegrees>-40</MinElevationDegrees>
+            <MaxElevationDegrees>90</MaxElevationDegrees>
+            <MinAzimuthDegrees>-180</MinAzimuthDegrees>
+            <MaxAzimuthDegrees>180</MaxAzimuthDegrees>
+            <IdleRotation>false</IdleRotation>
+            <MaxRangeMeters>400</MaxRangeMeters>
+            <RotationSpeed>0.001</RotationSpeed>
+            <ElevationSpeed>0.001</ElevationSpeed>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <MinFov>0.1</MinFov>
+            <MaxFov>1</MaxFov>
+            <DestroyEffect>BlockDestroyed_Medium</DestroyEffect>
+            <DestroySound>PoofExplosionCat2</DestroySound>
+            <PCU>50</PCU>
+            <IsAirTight>false</IsAirTight>
+            <TieredUpdateTimes>
+                <unsignedInt>10</unsignedInt>
+                <unsignedInt>0</unsignedInt>
+            </TieredUpdateTimes>
+            <LightRadius Min="1" Max="5" Default="5" />
+            <LightReflectorRadius Min="10" Max="600" Default="600" />
+            <LightFalloff Min="1" Max="3" Default="1.5" />
+            <LightIntensity Min="0.5" Max="5" Default="3" />
+            <Flare>SpotlightSmall</Flare>
+            <PointLightEmissiveMaterial>Emissive</PointLightEmissiveMaterial>
+            <SpotLightEmissiveMaterial>Emissive</SpotLightEmissiveMaterial>
+            <ReflectorThickness>1.5</ReflectorThickness>
+            <ReflectorTexture>Textures\Lights\reflector_small.dds</ReflectorTexture>
+            <ReflectorConeDegrees>52</ReflectorConeDegrees>
+            <LightDummyName>spotlight</LightDummyName>
+            <AiEnabled>false</AiEnabled>
+            <Range>0</Range>
+            <LightShaftOffset>-0.2</LightShaftOffset>
+            <DLC>Warfare2</DLC>
+        </Definition>
+        <Definition xsi:type="MyObjectBuilder_SearchlightDefinition">
+            <Id>
+                <TypeId>Searchlight</TypeId>
+                <SubtypeId>LargeSearchlight</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_Block_Searchlight</DisplayName>
+            <Icon>Textures\GUI\Icons\Cubes\Large_Searchlight_Racing.dds</Icon>
+            <Description>Description_Searchlight</Description>
+            <CubeSize>Large</CubeSize>
+            <GuiVisible>false</GuiVisible>
+            <PlaceDecals>false</PlaceDecals>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Large\Searchlight.mwm</Model>
+            <UseModelIntersection>true</UseModelIntersection>
+            <Components>
+                <Component Subtype="SteelPlate" Count="5" />
+                <Component Subtype="Construction" Count="10" />
+                <Component Subtype="LargeTube" Count="2" />
+                <Component Subtype="Motor" Count="4" />
+                <Component Subtype="Computer" Count="5" />
+                <Component Subtype="Construction" Count="10" />
+                <Component Subtype="BulletproofGlass" Count="4" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <MountPoints>
+                <MountPoint Side="Bottom" StartX="0.1" StartY="0.1" EndX="0.9" EndY="0.9" />
+            </MountPoints>
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.33" File="Models\Cubes\Large\SearchlightConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="0.66" File="Models\Cubes\Large\SearchlightConstruction_2.mwm" />
+                <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Large\SearchlightConstruction_3.mwm" />
+            </BuildProgressModels>
+            <VoxelPlacement>
+                <!--Possible settings Both,InVoxel,OutsideVoxel,Volumetric. If volumetric set than MaxAllowed and MinAllowed will be used.-->
+                <StaticMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0</MinAllowed>
+                </StaticMode>
+                <DynamicMode>
+                    <PlacementMode>OutsideVoxel</PlacementMode>
+                    <MaxAllowed>0.2</MaxAllowed>
+                    <MinAllowed>0.01</MinAllowed>
+                </DynamicMode>
+            </VoxelPlacement>
+            <BlockPairName>Searchlight</BlockPairName>
+            <MirroringY>Z</MirroringY>
+            <MirroringZ>Y</MirroringZ>
+            <EdgeType>Light</EdgeType>
+            <BuildTimeSeconds>24</BuildTimeSeconds>
+            <HasInventory>false</HasInventory>
+            <OverlayTexture>Textures\GUI\Screens\camera_overlay.dds</OverlayTexture>
+            <WeaponDefinitionId Subtype="LargeInteriorTurret" />
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.001</RequiredPowerInput>
+            <MinElevationDegrees>-40</MinElevationDegrees>
+            <MaxElevationDegrees>90</MaxElevationDegrees>
+            <MinAzimuthDegrees>-180</MinAzimuthDegrees>
+            <MaxAzimuthDegrees>180</MaxAzimuthDegrees>
+            <IdleRotation>true</IdleRotation>
+            <MaxRangeMeters>600</MaxRangeMeters>
+            <RotationSpeed>0.0005</RotationSpeed>
+            <ElevationSpeed>0.0005</ElevationSpeed>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <MinFov>0.1</MinFov>
+            <MaxFov>1</MaxFov>
+            <DestroyEffect>BlockDestroyed_Large</DestroyEffect>
+            <DestroySound>PoofExplosionCat3</DestroySound>
+            <PCU>50</PCU>
+            <IsAirTight>false</IsAirTight>
+            <TieredUpdateTimes>
+                <unsignedInt>10</unsignedInt>
+                <unsignedInt>0</unsignedInt>
+            </TieredUpdateTimes>
+            <LightRadius Min="2" Max="10" Default="5" />
+            <LightReflectorRadius Min="10" Max="800" Default="800" />
+            <LightFalloff Min="1" Max="3" Default="1.5" />
+            <LightIntensity Min="0.5" Max="5" Default="1" />
+            <Flare>SpotlightLarge</Flare>
+            <PointLightEmissiveMaterial>Emissive</PointLightEmissiveMaterial>
+            <SpotLightEmissiveMaterial>Emissive</SpotLightEmissiveMaterial>
+            <ReflectorThickness>7</ReflectorThickness>
+            <ReflectorTexture>Textures\Lights\reflector_large.dds</ReflectorTexture>
+            <ReflectorConeDegrees>52</ReflectorConeDegrees>
+            <LightDummyName>spotlight</LightDummyName>
+            <AiEnabled>false</AiEnabled>
+            <Range>0</Range>
+            <LightShaftOffset>-0.4</LightShaftOffset>
+            <DLC>Warfare2</DLC>
+        </Definition>
         <Definition Enabled="false">
             <Id>
                 <TypeId>LargeGatlingTurret</TypeId>
@@ -395,10 +390,9 @@
             <MuzzleProjectileDummyName>muzzle_projectile</MuzzleProjectileDummyName>
             <CameraDummyName>camera</CameraDummyName>
         </Definition>
-
-        <Definition xsi:type="MyObjectBuilder_LargeTurretBaseDefinition">
+        <Definition xsi:type="MyObjectBuilder_ConveyorSorterDefinition">
             <Id>
-                <TypeId>LargeMissileTurret</TypeId>
+                <TypeId>ConveyorSorter</TypeId>
                 <SubtypeId>AutoCannonTurret</SubtypeId>
             </Id>
             <DisplayName>DisplayName_Block_AutoCannonTurret</DisplayName>
@@ -453,7 +447,7 @@
             <InventoryMaxVolume>0.072</InventoryMaxVolume>
             <DamageEffectName>Damage_WeapExpl_Damaged</DamageEffectName>
             <DamagedSound>ParticleWeapExpl</DamagedSound>
-            <ResourceSinkGroup>Defense</ResourceSinkGroup>
+            <ResourceSinkGroup>DefenseAdative</ResourceSinkGroup>
             <MinElevationDegrees>-10</MinElevationDegrees>
             <MaxElevationDegrees>180</MaxElevationDegrees>
             <MinAzimuthDegrees>-180</MinAzimuthDegrees>
@@ -461,7 +455,7 @@
             <RotationSpeed>0.001</RotationSpeed>
             <ElevationSpeed>0.001 </ElevationSpeed>
             <IdleRotation>true</IdleRotation>
-            <MaxRangeMeters>600</MaxRangeMeters>
+            <MaxRangeMeters>1500</MaxRangeMeters>
             <MinFov>0.1</MinFov>
             <MaxFov>1.04719755</MaxFov>
             <EmissiveColorPreset>Default</EmissiveColorPreset>
@@ -493,7 +487,6 @@
             <MuzzleProjectileDummyName>muzzle_projectile</MuzzleProjectileDummyName>
             <CameraDummyName>camera</CameraDummyName>
         </Definition>
-        
         <Definition Enabled="false">
             <Id>
                 <TypeId>SmallMissileLauncherReload</TypeId>
@@ -552,7 +545,6 @@
                 <string>Weapons</string>
             </TargetingGroups>
         </Definition>
-        
         <Definition xsi:type="MyObjectBuilder_ConveyorSorterDefinition">
             <Id>
                 <TypeId>ConveyorSorter</TypeId>
@@ -611,7 +603,6 @@
                 <string>Weapons</string>
             </TargetingGroups>
         </Definition>
-
         <Definition Enabled="false">
             <Id>
                 <TypeId>SmallMissileLauncherReload</TypeId>
@@ -668,7 +659,6 @@
                 <string>Weapons</string>
             </TargetingGroups>
         </Definition>
-
         <Definition xsi:type="MyObjectBuilder_ConveyorSorterDefinition">
             <Id>
                 <TypeId>ConveyorSorter</TypeId>
@@ -725,10 +715,7 @@
                 <string>Weapons</string>
             </TargetingGroups>
         </Definition>
-
-
         <!-- Warfare 3 stuff -->
-
         <Definition xsi:type="MyObjectBuilder_LargeTurretBaseDefinition">
             <Id>
                 <TypeId>LargeMissileTurret</TypeId>
@@ -824,8 +811,7 @@
             </AimingOffset>
             <DLC>Warfare3</DLC>
         </Definition>
-
-<Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
+        <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
             <Id>
                 <TypeId>SmallMissileLauncher</TypeId>
                 <SubtypeId>LargeBlockLargeCalibreGunType2</SubtypeId>
@@ -892,7 +878,6 @@
             </DamageEffectOffset>
             <DLC>Warfare3</DLC>
         </Definition>
-
         <Definition xsi:type="MyObjectBuilder_LargeTurretBaseDefinition">
             <Id>
                 <TypeId>LargeMissileTurret</TypeId>
@@ -983,8 +968,7 @@
             <ForwardCameraOffset>0.2</ForwardCameraOffset>
             <DLC>Warfare3</DLC>
         </Definition>
-        
-                <Definition xsi:type="MyObjectBuilder_LargeTurretBaseDefinition">
+        <Definition xsi:type="MyObjectBuilder_LargeTurretBaseDefinition">
             <Id>
                 <TypeId>LargeMissileTurret</TypeId>
                 <SubtypeId>SmallBlockMediumCalibreTurretType2</SubtypeId>
@@ -1073,7 +1057,6 @@
             <ForwardCameraOffset>0.6</ForwardCameraOffset>
             <DLC>Warfare3</DLC>
         </Definition>
-
         <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
             <Id>
                 <TypeId>SmallMissileLauncherReload</TypeId>
@@ -1138,7 +1121,6 @@
             </DamageEffectOffset>
             <DLC>Warfare3</DLC>
         </Definition>
-
         <Definition xsi:type="MyObjectBuilder_LargeTurretBaseDefinition">
             <Id>
                 <TypeId>LargeGatlingTurret</TypeId>
@@ -1243,7 +1225,6 @@
             <IsAirTight>false</IsAirTight>
             <DLC>Warfare3</DLC>
         </Definition>
-
         <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
             <Id>
                 <TypeId>SmallGatlingGun</TypeId>
@@ -1311,7 +1292,6 @@
             </DamageEffectOffset>
             <DLC>Warfare3</DLC>
         </Definition>
-
         <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
             <Id>
                 <TypeId>SmallMissileLauncher</TypeId>
@@ -1370,7 +1350,6 @@
             <PCU>135</PCU>
             <DLC>Warfare3</DLC>
         </Definition>
-
         <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
             <Id>
                 <TypeId>SmallMissileLauncher</TypeId>
@@ -1428,7 +1407,6 @@
             <PCU>135</PCU>
             <DLC>Warfare3</DLC>
         </Definition>
-
         <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
             <Id>
                 <TypeId>SmallMissileLauncher</TypeId>
@@ -1503,7 +1481,6 @@
                 <string>Weapons</string>
             </TargetingGroups>
         </Definition>
-        
         <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
             <Id>
                 <TypeId>SmallMissileLauncher</TypeId>
@@ -1650,8 +1627,6 @@
                 <string>Weapons</string>
             </TargetingGroups>
         </Definition>
-
-
         <Definition xsi:type="MyObjectBuilder_WeaponBlockDefinition">
             <Id>
                 <TypeId>SmallMissileLauncher</TypeId>
@@ -1724,8 +1699,5 @@
                 <string>Weapons</string>
             </TargetingGroups>
         </Definition>
-
     </CubeBlocks>
-
-
-    </Definitions>
+</Definitions>
